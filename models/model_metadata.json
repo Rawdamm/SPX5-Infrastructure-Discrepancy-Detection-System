@@ -1,0 +1,46 @@
+{
+  "model_version": "2.0.0",
+  "model_type": "random_forest",
+  "training_date": "2026-06-24T11:10:13.688813+00:00",
+  "sample_count": 116,
+  "real_sample_count": 29,
+  "synthetic_sample_count": 87,
+  "features_used": [
+    "field_name",
+    "zone",
+    "operational_impact",
+    "planned_value",
+    "actual_value",
+    "delta",
+    "delta_percentage",
+    "previous_occurrences",
+    "repair_time",
+    "repair_cost"
+  ],
+  "categorical_features": [
+    "field_name",
+    "zone",
+    "operational_impact"
+  ],
+  "numeric_features": [
+    "planned_value",
+    "actual_value",
+    "delta",
+    "delta_percentage",
+    "previous_occurrences",
+    "repair_time",
+    "repair_cost"
+  ],
+  "target_column": "human_severity_label",
+  "class_labels": [
+    "CRITICAL",
+    "HIGH",
+    "MEDIUM",
+    "LOW"
+  ],
+  "metrics": {
+    "cv_f1_weighted_mean": 0.7443,
+    "cv_f1_weighted_std": 0.1446,
+    "test_f1_weighted": 0.758
+  }
+}
